@@ -1,0 +1,9 @@
+@plugin "daisyui";
+@import "tailwindcss";
+
+@theme{
+    --color-yellow:#FFCA40;
+    --color-red:#C8161D;
+    --color-grey:#808080;
+    --color-OfWhite:#F8F8F7;
+}
